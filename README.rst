@@ -23,4 +23,4 @@ In the ``Variational/fmm`` folder, run
 
 to compile the fast marching method code.
 
-The SVGD code is adapted from [https://github.com/xin2zhang/VIP](https://github.com/xin2zhang/VIP).
+The SVGD code is adapted from `<https://github.com/xin2zhang/VIP>`_.
